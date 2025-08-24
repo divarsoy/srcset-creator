@@ -1,0 +1,33 @@
+{
+  "name": "srcset-creator",
+  "version": "1.0.0",
+  "description": "A command line tool to automatically generate responsive image srcsets from HTML files",
+  "main": "src/index.js",
+  "bin": {
+    "srcset-creator": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "responsive-images",
+    "srcset",
+    "html",
+    "image-optimization",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "sharp": "^0.33.0",
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
